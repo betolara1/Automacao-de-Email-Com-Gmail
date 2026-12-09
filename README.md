@@ -80,15 +80,6 @@ Email enviado com sucesso para: cliente2@email.com
 
 ---
 
-## 🗺️ Próximos passos
-
-- [ ] Assunto e corpo vindos de um template (Jinja2), com o nome do contato
-- [ ] Ler os contatos de CSV e gerar um relatório de envios
-- [ ] Testes com `unittest.mock` no lugar do SMTP
-- [ ] Intervalo entre envios para respeitar os limites do Gmail
-
----
-
 ## 👨‍💻 Autor
 
 **Roberto Kantovitz Lara**, desenvolvedor Java Full Stack
