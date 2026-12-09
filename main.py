@@ -44,8 +44,8 @@ def enviar_emails(lista_destinatarios, remetente, senha):
 if __name__ == "__main__":
     # 1. Obter credenciais de forma segura 
     # Idealmente, use variáveis de ambiente como: meu_email = os.getenv("EMAIL_REMETENTE")
-    meu_email = "" # COLOQUE SEU E-MAIL AQUI
-    minha_senha = ""  # COLOQUE SUA SENHA DE APLICATIVO AQUI
+    meu_email = os.getenv("EMAIL_REMETENTE", "")
+    minha_senha = os.getenv("EMAIL_SENHA_APP", "")  # senha de app do Google
     
     # 2. Ler os e-mails corretamente
     try:
